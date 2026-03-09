@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # mvcProject
 =======
 # mvc_project_datagroup
@@ -18,3 +19,6 @@ For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
 >>>>>>> e9dac9b (Initial commit)
+=======
+# hw34
+>>>>>>> fe3d6ab7815d843e076c0810d91d7df5a710bd3f
