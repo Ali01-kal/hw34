@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "779281276203",
+    "project_id": "mvcproject-e3288",
+    "storage_bucket": "mvcproject-e3288.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:779281276203:android:a2d9fddfd288c2b846f96e",
+        "android_client_info": {
+          "package_name": "com.example.mvc_project_datagroup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAufMN9VtFC_yBTFML5l43dJNY7M_xBy8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
